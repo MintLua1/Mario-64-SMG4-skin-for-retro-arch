@@ -1,0 +1,65 @@
+cheats = 16
+
+cheat0_desc = "SMG4 Overalls Shade 1"
+cheat0_code = "8107EC20 7F7F"
+cheat0_enable = true
+
+cheat1_desc = "SMG4 Overalls Shade 2"
+cheat1_code = "8107EC22 7F00"
+cheat1_enable = true
+
+cheat2_desc = "SMG4 Overalls Shade 3"
+cheat2_code = "8107EC24 7F7F"
+cheat2_enable = true
+
+cheat3_desc = "SMG4 Overalls Shade 4"
+cheat3_code = "8107EC26 7F00"
+cheat3_enable = true
+
+cheat4_desc = "SMG4 Overalls Light 1"
+cheat4_code = "8107EC28 FFFF"
+cheat4_enable = true
+
+cheat5_desc = "SMG4 Overalls Light 2"
+cheat5_code = "8107EC2A FF00"
+cheat5_enable = true
+
+cheat6_desc = "SMG4 Overalls Light 3"
+cheat6_code = "8107EC2C FFFF"
+cheat6_enable = true
+
+cheat7_desc = "SMG4 Overalls Light 4"
+cheat7_code = "8107EC2E FF00"
+cheat7_enable = true
+
+cheat8_desc = "SMG4 Hat/Shirt Shade 1"
+cheat8_code = "8107EC38 0000"
+cheat8_enable = true
+
+cheat9_desc = "SMG4 Hat/Shirt Shade 2"
+cheat9_code = "8107EC3A 7F00"
+cheat9_enable = true
+
+cheat10_desc = "SMG4 Hat/Shirt Shade 3"
+cheat10_code = "8107EC3C 0000"
+cheat10_enable = true
+
+cheat11_desc = "SMG4 Hat/Shirt Shade 4"
+cheat11_code = "8107EC3E 7F00"
+cheat11_enable = true
+
+cheat12_desc = "SMG4 Hat/Shirt Light 1"
+cheat12_code = "8107EC40 0000"
+cheat12_enable = true
+
+cheat13_desc = "SMG4 Hat/Shirt Light 2"
+cheat13_code = "8107EC42 FF00"
+cheat13_enable = true
+
+cheat14_desc = "SMG4 Hat/Shirt Light 3"
+cheat14_code = "8107EC44 0000"
+cheat14_enable = true
+
+cheat15_desc = "SMG4 Hat/Shirt Light 4"
+cheat15_code = "8107EC46 FF00"
+cheat15_enable = true
